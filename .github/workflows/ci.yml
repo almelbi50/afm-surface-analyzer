@@ -28,7 +28,7 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           python -m pip install ".[test]" pymupdf
-      - name: Test (Gwyddion cross-check is skipped: Gwyddion is not installed on the runners)
+      - name: Test (the Gwyddion cross-check is skipped on the runners)
         run: python -m pytest -ra
 
   notebook-in-sync:
