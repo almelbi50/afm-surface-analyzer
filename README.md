@@ -66,7 +66,8 @@ pip install .
 pip install ".[test]"                        # + pytest and gwyfile, to run the tests
 ```
 
-Python ≥ 3.10. Dependencies (installed automatically): NumPy, SciPy, Matplotlib, scikit-image, pySPM,
+Python ≥ 3.10. Bruker/NanoScope files need pySPM, which supports Python 3.10–3.12 only;
+every other format also works on newer Python versions. Dependencies (installed automatically): NumPy, SciPy, Matplotlib, scikit-image, pySPM,
 arabic-reshaper, python-bidi.
 
 ## Usage

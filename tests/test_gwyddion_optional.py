@@ -24,6 +24,8 @@ NM = {"Sa", "Sq", "Sp", "Sv", "Sz"}
 @pytest.mark.parametrize("path", FILES, ids=[os.path.basename(f)[:3] for f in FILES])
 def test_parameters_match_gwyddion(afm, path):
     name = os.path.basename(path)
+    if name[:3] in ("P3_", "P4_", "P5_", "P6_", "P7_"):      # Bruker files
+        pytest.importorskip("pySPM")
     d = afm.read_afm(name, open(path, "rb").read(), scan_size_um={"07_": 2.0, "P2_": 3.0}.get(name[:3]))
     r = afm.analyze(d, level="plane", grains=False)
     field = G.from_numpy(d.z * 1e-9, d.size[0] * 1e-6, d.size[1] * 1e-6)

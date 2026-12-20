@@ -28,7 +28,7 @@ dependencies = [
     "scipy>=1.9",
     "matplotlib>=3.6",
     "scikit-image>=0.20",
-    "pySPM>=0.3",
+    "pySPM>=0.3; python_version < '3.13'",
     "arabic-reshaper>=3.0",
     "python-bidi>=0.4",
 ]
