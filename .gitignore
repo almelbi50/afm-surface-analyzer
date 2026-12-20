@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+quickstart_*
+src/afm_surface_analyzer/assets/ToshA-*.ttf
+*.exe
+# manuscript draft, added once its author statements are complete
+paper/

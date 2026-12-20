@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "AFM Surface Analyzer"
+abstract: >-
+  ISO 25178 areal roughness, power spectral density with Hurst exponent, height-height
+  correlation and grain analysis of atomic force microscopy height maps, with a bilingual
+  (English/Arabic) PDF report. Runs as a Python package and command-line tool, a Google Colab
+  notebook and a Windows desktop application.
+type: software
+license: MIT
+version: "2.1.0"
+date-released: "2026-11-18"
+authors:
+  - given-names: "Mohammd"
+    family-names: "Almelbi"
+  - name: "phy-lab.com"
+    website: "https://phy-lab.com"
+repository-code: "https://github.com/almelbi50/afm-surface-analyzer"
+url: "https://phy-lab.com"
+keywords:
+  - atomic force microscopy
+  - surface roughness
+  - ISO 25178
+  - power spectral density
+  - Hurst exponent
+  - surface metrology

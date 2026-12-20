@@ -1,0 +1,63 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "afm-surface-analyzer"
+version = "2.1.0"
+description = "ISO 25178 areal roughness, PSD/Hurst, HHCF and grain analysis of AFM height maps with a bilingual PDF report"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{ name = "Mohammd Almelbi (phy-lab.com)" }]
+keywords = ["atomic force microscopy", "AFM", "surface roughness", "ISO 25178", "power spectral density",
+            "Hurst exponent", "metrology", "Gwyddion", "Bruker"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Education",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Physics",
+    "Natural Language :: English",
+    "Natural Language :: Arabic",
+]
+dependencies = [
+    "numpy>=1.23",
+    "scipy>=1.9",
+    "matplotlib>=3.6",
+    "scikit-image>=0.20",
+    "pySPM>=0.3",
+    "arabic-reshaper>=3.0",
+    "python-bidi>=0.4",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7", "gwyfile>=0.3"]
+colab = ["ipywidgets>=8"]
+exe = ["pyinstaller>=6"]
+
+[project.scripts]
+afm-surface-analyzer = "afm_surface_analyzer.core:main"
+
+[project.gui-scripts]
+afm-surface-analyzer-gui = "afm_surface_analyzer.app:main"
+
+[project.urls]
+Homepage = "https://phy-lab.com"
+Source = "https://github.com/almelbi50/afm-surface-analyzer"
+Issues = "https://github.com/almelbi50/afm-surface-analyzer/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+afm_surface_analyzer = ["assets/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "gwyddion: cross-check against an installed Gwyddion (skipped when Gwyddion is not available)",
+    "published: uses the published datasets in validation/published-data",
+]

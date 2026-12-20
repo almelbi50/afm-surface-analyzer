@@ -1,0 +1,120 @@
+{
+ "01_grating_A10nm_lambda0.5um.gwy": {
+  "settings": {},
+  "Sq": 7.071067811865475,
+  "Sa": 6.366197723675814,
+  "Ssk": 0.0,
+  "Sku": 1.5,
+  "Sdq": 0.08885765876316733,
+  "Sal": 0.10897644578775628,
+  "Std": 90.0,
+  "tol": {
+   "Sq": 0.01,
+   "Sa": 0.01,
+   "Ssk": 0.02,
+   "Sku": 0.03,
+   "Sdq": 0.015,
+   "Sal": 0.03,
+   "Std": 2.0
+  },
+  "rel": [
+   "Sq",
+   "Sa",
+   "Sku",
+   "Sdq",
+   "Sal"
+  ]
+ },
+ "02_selfaffine_H0.5_matrix_m.txt": {
+  "settings": {},
+  "Sq": 4.619079189959621,
+  "H": 0.5,
+  "Df": 2.5,
+  "tol": {
+   "Sq": 0.01,
+   "H": 0.05,
+   "Df": 0.05
+  },
+  "rel": [
+   "Sq"
+  ]
+ },
+ "03_selfaffine_H0.8_xyz_m.xyz": {
+  "settings": {},
+  "Sq": 2.7296926639427292,
+  "H": 0.8,
+  "Df": 2.2,
+  "size_um": 2.0,
+  "tol": {
+   "Sq": 0.01,
+   "H": 0.06,
+   "Df": 0.06,
+   "size_um": 0.0001
+  },
+  "rel": [
+   "Sq",
+   "size_um"
+  ]
+ },
+ "04_grains_40_isolated.gwy": {
+  "settings": {},
+  "N": 40,
+  "cap_radius_um": 0.15,
+  "cap_height_nm": 20.0,
+  "tol": {
+   "N": 0,
+   "d_eq": 0.03
+  },
+  "rel": [
+   "d_eq"
+  ]
+ },
+ "05_grains_150_touching_matrix_nm.txt": {
+  "settings": {},
+  "N": 150,
+  "tol": {
+   "N": 2
+  }
+ },
+ "06_bow_and_line_steps.gwy": {
+  "settings": {
+   "level": "poly2",
+   "align_rows": true
+  },
+  "Sq": 2.0,
+  "tol": {
+   "Sq": 0.05
+  },
+  "rel": [
+   "Sq"
+  ]
+ },
+ "07_no_scan_size_z_um.txt": {
+  "settings": {
+   "scan_size_um": 2.0
+  },
+  "Sq": 3.902109144006148,
+  "size_um": 2.0,
+  "tol": {
+   "Sq": 0.01,
+   "size_um": 1e-09
+  },
+  "rel": [
+   "Sq",
+   "size_um"
+  ]
+ },
+ "08_roughness_on_waviness.gwy": {
+  "settings": {
+   "l_cutoff_um": 0.5
+  },
+  "Sq": 1.0,
+  "Sq_no_filter": null,
+  "tol": {
+   "Sq": 0.05
+  },
+  "rel": [
+   "Sq"
+  ]
+ }
+}
